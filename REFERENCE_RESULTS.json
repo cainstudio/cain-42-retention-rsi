@@ -1,0 +1,150 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 11,
+  "PASS": 11,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 11,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "rtr-waste-router-2026-11-30",
+   "seal": "OMEGA-000001033",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_rtr_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.6
+  },
+  {
+   "bundle": "rtr1-retention-rsi-2026-12-04",
+   "seal": "OMEGA-000001918",
+   "listing": "MANIFEST.json",
+   "files_verified": 13,
+   "verifier": "verify_rtr1_offline.py",
+   "tail": "SUMMARY: 93/93 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.53
+  },
+  {
+   "bundle": "rtr2-capacity-ceiling-2026-12-04",
+   "seal": "OMEGA-000001921",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_rtr2_offline.py",
+   "tail": "SUMMARY: 78/78 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.42
+  },
+  {
+   "bundle": "rtr2-distillation-2026-12-04",
+   "seal": "OMEGA-000001957",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_rtr2_offline.py",
+   "tail": "SUMMARY: 104/104 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.45
+  },
+  {
+   "bundle": "rtr3-partitioning-2026-12-04",
+   "seal": "OMEGA-000001961",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_rtr3_offline.py",
+   "tail": "SUMMARY: 109/109 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.36
+  },
+  {
+   "bundle": "rtr4-capacity-2026-12-04",
+   "seal": "OMEGA-000001964",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_rtr4_offline.py",
+   "tail": "SUMMARY: 100/100 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.23
+  },
+  {
+   "bundle": "rtr4-capacity-scaling-2026-12-04",
+   "seal": "OMEGA-000001968",
+   "listing": "MANIFEST.json",
+   "files_verified": 6,
+   "verifier": "verify_rtr4_offline.py",
+   "tail": "SUMMARY: 49/49 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.2
+  },
+  {
+   "bundle": "rtr5-breadth-2026-12-04",
+   "seal": "OMEGA-000001967",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_rtr5_offline.py",
+   "tail": "SUMMARY: 82/82 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.21
+  },
+  {
+   "bundle": "rtr6-filter-2026-12-04",
+   "seal": "OMEGA-000001969",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_rtr6_offline.py",
+   "tail": "SUMMARY: 86/86 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.29
+  },
+  {
+   "bundle": "rtr7-predict-2026-12-04",
+   "seal": "OMEGA-000001970",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_rtr7_offline.py",
+   "tail": "SUMMARY: 98/98 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.27
+  },
+  {
+   "bundle": "rtr8-cross-2026-12-04",
+   "seal": "OMEGA-000001972",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_rtr8_offline.py",
+   "tail": "SUMMARY: 95/95 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.2
+  }
+ ]
+}
